@@ -52,5 +52,14 @@
 		"image_url": "./media/projects/joven-esperanza.png",
 		"repo_url": "https://github.com/mmppppss/sistema_j_e",
 		"url": null
+	},
+	{
+		"id": 6,
+		"title": "EduPlataform",
+		"description": "Sistema web para la gestión administrativa de instituciones educativas. Incluye desarrollo frontend y backend en laravel e integración con bases de datos.",
+		"category": "software",
+		"image_url": null,
+		"repo_url": "https://github.com/mmppppss/eduplataform",
+		"url": "https://cedechaco.rf.gd"
 	}
 ]
