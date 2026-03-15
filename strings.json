@@ -31,7 +31,7 @@
 			},
 			{
 				"name": "Lenguajes de Programación",
-				"description": "JavaScript, PHP, Java, Python, C"
+				"description": "C, Typescript, JavaScript, PHP, Java, Python"
 			},
 			{
 				"name": "Soluciones en la Nube",
@@ -47,6 +47,11 @@
 			}
 		],
 		"experience": [
+			{
+				"title": "Backend Developer in TekovHR",
+				"period": "Noviembre 2026 - Marzo 2026",
+				"description": "Implementacion de modulos nuevos, administracion de base de datos, administracion basica de AWS"
+			},
 			{
 				"title": "Desarrollador Web Freelance",
 				"period": "Junio 2021 – Actual",
@@ -103,7 +108,7 @@
 			},
 			{
 				"name": "Programming Languages",
-				"description": "JavaScript, PHP, Java, Python, C"
+				"description": "C, Typescript, JavaScript, PHP, Java, Python"
 			},
 			{
 				"name": "Cloud Solutions",
@@ -119,6 +124,11 @@
 			}
 		],
 		"experience": [
+			{
+				"title": "Backend Developer in TekovHR",
+				"period": "November 2026 - March 2026",
+				"description": "Implementation of new modules, database administration, novice AWS administration"
+			},
 			{
 				"title": "Freelance Web Developer",
 				"period": "June 2021 – Present",
