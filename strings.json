@@ -1,0 +1,164 @@
+{
+	"es": {
+		"about": "Estudiante de Ingeniería Informática con sólidos conocimientos en sistemas operativos Linux, automatización y desarrollo web tanto backend como frontend. Interesado en contribuir al desarrollo de soluciones eficientes y escalables, construcción de herramientas de Ingeniería y optimización. Tengo experiencia en desarrollo web, bases de datos, administración de servidores y tecnologías cloud como AWS. Mi enfoque principal es crear sistemas robustos, bien estructurados y orientados al rendimiento.",
+		"sections": {
+			"contact":"Contacto",
+			"projects":"Proyectos",
+			"about":"Sobre Mi",
+			"education":"Educación",
+			"experience":"Experiencia"
+		},
+		"skills": [
+			{
+				"name": "Sistemas Operativos",
+				"description": "GNU/Linux (Arch Linux, Debian, Ubuntu Server), Windows Server, BSD"
+			},
+			{
+				"name": "Administración de Servidores",
+				"description": "Instalación, configuración y mantenimiento de servidores Debian y Windows Server. SSH, RDP, VNC"
+			},
+			{
+				"name": "Redes",
+				"description": "Direccionamiento IP, DHCP, DNS y protocolos TCP/IP (SMTP, SFTP, SSH)"
+			},
+			{
+				"name": "Lenguajes de Programación",
+				"description": "TypeScript, JavaScript, PHP, Java, Python, C"
+			},
+			{
+				"name": "Desarrollo Backend",
+				"description": "Node.js (Express, Sequelize, DrizzleORM), Flask, Laravel"
+			},
+			{
+				"name": "Desarrollo Frontend",
+				"description": "React.js, React Native, Flet"
+			},
+			{
+				"name": "Bases de Datos",
+				"description": "MySQL, PostgreSQL, SQL Server, Supabase"
+			},
+			{
+				"name": "Cloud (AWS)",
+				"description": "EC2, RDS, S3, Elastic Beanstalk, Lightsail"
+			},
+			{
+				"name": "DevOps / Infraestructura",
+				"description": "Git, GitHub Actions, SSH, RDP, VNC"
+			},
+			{
+				"name": "Automatización",
+				"description": "Bash scripting"
+			}
+		],
+		"experience": [
+			{
+				"title": "Desarrollador Backend — TekovHr",
+				"period": "Noviembre 2025 – Mayo 2026",
+				"description": "Desarrollo y mantenimiento de módulos backend para sistemas internos de recursos humanos. Creación de nuevos módulos funcionales orientados a la escalabilidad y mantenibilidad del sistema. Desarrollo de API REST siguiendo buenas prácticas de arquitectura backend. Uso de NodeJS, Express y ORM Sequelize con MySQL. Gestión de servicios en la nube utilizando AWS (Elastic Beanstalk, EC2, Lambda)."
+			},
+			{
+				"title": "Desarrollador Web Freelance",
+				"period": "Junio 2021 – Actual",
+				"description": "Diseño y mantenimiento de sitios web, desarrollo de APIs, integración frontend/backend y despliegue en la nube."
+			},
+			{
+				"title": "Proyectos Personales",
+				"period": "2020 – Actual",
+				"description": "Aplicaciones móviles, sistemas web y bots de automatización con diversas tecnologías."
+			}
+		],
+		"education": [
+			{
+				"title": "Ingeniería Informática - UAGRM",
+				"period": "Marzo 2022 – Actual (9no semestre)",
+				"description": "Enfoque en sistemas, bases de datos y desarrollo de software."
+			},
+			{
+				"title": "Técnico Medio en Redes y Sistemas Informáticos - Santa Clara",
+				"period": "Febrero 2020 – Diciembre 2021",
+				"description": "Formación técnica en redes, servidores y sistemas operativos."
+			}
+		]
+	},
+	"en": {
+		"about": "Computer Science Engineering student with solid knowledge in Linux operating systems, automation, and both backend and frontend web development. Interested in contributing to the development of efficient and scalable solutions, engineering tools, and optimization. I have experience in web development, databases, server administration, and cloud technologies such as AWS. My main focus is building robust, well-structured, and performance-oriented systems.",
+		"sections": {
+			"contact":"Contact",
+			"projects":"Projects",
+			"about":"About Me",
+			"education":"Education",
+			"experience":"Experience"
+		},
+		"skills": [
+			{
+				"name": "Operating Systems",
+				"description": "GNU/Linux (Arch Linux, Debian, Ubuntu Server), Windows Server, BSD"
+			},
+			{
+				"name": "Server Administration",
+				"description": "Installation, configuration, and maintenance of Debian and Windows Server. SSH, RDP, VNC"
+			},
+			{
+				"name": "Networking",
+				"description": "IP addressing, DHCP, DNS, and TCP/IP protocols (SMTP, SFTP, SSH)"
+			},
+			{
+				"name": "Programming Languages",
+				"description": "TypeScript, JavaScript, PHP, Java, Python, C"
+			},
+			{
+				"name": "Backend Development",
+				"description": "Node.js (Express, Sequelize, DrizzleORM), Flask, Laravel"
+			},
+			{
+				"name": "Frontend Development",
+				"description": "React.js, React Native, Flet"
+			},
+			{
+				"name": "Databases",
+				"description": "MySQL, PostgreSQL, SQL Server, Supabase"
+			},
+			{
+				"name": "Cloud (AWS)",
+				"description": "EC2, RDS, S3, Elastic Beanstalk, Lightsail"
+			},
+			{
+				"name": "DevOps / Infrastructure",
+				"description": "Git, GitHub Actions, SSH, RDP, VNC"
+			},
+			{
+				"name": "Automation",
+				"description": "Bash scripting"
+			}
+		],
+		"experience": [
+			{
+				"title": "Backend Developer — TekovHr",
+				"period": "November 2025 – May 2026",
+				"description": "Development and maintenance of backend modules for internal human resources systems. Creation of new functional modules focused on system scalability and maintainability. REST API development following backend architecture best practices. NodeJS, Express, and Sequelize ORM with MySQL. Cloud service management using AWS (Elastic Beanstalk, EC2, Lambda)."
+			},
+			{
+				"title": "Freelance Web Developer",
+				"period": "June 2021 – Present",
+				"description": "Design and maintenance of websites, API development, frontend/backend integration, and cloud deployment."
+			},
+			{
+				"title": "Personal Projects",
+				"period": "2020 – Present",
+				"description": "Mobile applications, web systems, and automation bots using various technologies."
+			}
+		],
+		"education": [
+			{
+				"title": "Computer Science Engineering - UAGRM",
+				"period": "March 2022 – Present (9th semester)",
+				"description": "Focus on systems, databases, and software development."
+			},
+			{
+				"title": "Technician in Networks and Computer Systems - Santa Clara",
+				"period": "February 2020 – December 2021",
+				"description": "Technical training in networks, servers, and operating systems."
+			}
+		]
+	}
+}
