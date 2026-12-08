@@ -4,7 +4,7 @@
     "title": "Tienda",
     "description": "Tienda Virtual Personalizable con generador de imagen de productos, historias para redes, catalogo, panel de administracion. Hecho en React + Suppabase",
     "category": "web",
-    "image_url": "./media/tienda.png",
+    "image_url": "./media/projects/tienda.png",
     "repo_url": "https://github.com/mmppppss/tienda-virtual",
     "url": "https://mpps.qzz.io/tienda-virtual"
   },
